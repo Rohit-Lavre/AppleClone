@@ -1,0 +1,535 @@
+@font-face {
+    font-family: apple;
+    src: url(./sf-pro-display_regular.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+   
+    box-sizing: border-box;
+    font-family: apple;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    height: 60px;
+    background-color: #2a2828;
+}
+#nav a{
+    text-decoration: none;
+    color: white; 
+    font-size: 20px;
+    font-weight: 100;
+}
+#nav i{
+    color: white ;
+    font-size: 30px;
+    font-weight: 100;
+}
+
+#hero{
+    height: 90%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ci/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_medium_2x.jpg);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding-top: 30px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+}
+
+#hero h1{
+    font-family: apple;
+    font-size: 70px;
+   
+}
+
+#hero p{
+    font-size: 40px;
+    font-weight: 100;
+}
+#hero-btn{
+    display: flex;
+    gap: 20px;
+}
+#hero-btn button{
+    border: none;
+    background-color: royalblue;
+    padding: 20px 40px ;
+    color: white;
+    font-family: apple;
+    border-radius: 50px;
+    font-size: 20px;
+}
+#btn2{
+    background-color: black !important;
+    border: 2px solid royalblue !important;
+    color: royalblue !important;
+}
+
+
+#hero2{
+    height: 90%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ci/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_medium_2x.jpg);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding-top: 30px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+}
+
+#hero3{
+    height: 90%;
+    width: 100%;
+    background-image: url(https://www.apple.com/v/home/ci/images/heroes/macbook-pro-m5/hero_macbook_pro_m5__fjgmapbkxo2u_medium_2x.jpg);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding-top: 30px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+}
+
+
+#hero2 h1{
+    font-family: apple;
+    font-size: 70px;
+    color: black;
+   
+}
+
+#hero2 p{
+    font-size: 30px;
+    font-weight: 100;
+    color: black;
+}
+
+#hero2 #hero-btn button{
+    border: none;
+    background-color: royalblue;
+    padding: 20px 40px ;
+    color: white;
+    font-family: apple;
+    border-radius: 50px;
+    font-size: 20px;
+}
+#hero2 #btn2{
+    background-color: rgb(255, 255, 255) !important;
+    border: 2px solid royalblue !important;
+    color: royalblue !important;
+}
+
+
+#hero3 h1{
+    font-family: apple;
+    font-size: 70px;
+   
+   
+}
+
+#hero3 p{
+    font-size: 30px;
+    font-weight: 100;
+    
+}
+
+#product-section{
+    min-height: 700px;
+    padding-bottom: 30px;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+
+#product1{
+    margin: 10px;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    color: black;
+    padding-top: 40px;
+    height: 610px;
+    width: 48% ;
+    background-image: url(https://www.apple.com/v/home/ci/images/promos/macos-continuity/promo_macos_continuity__ghk221sska2q_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#product1 button{
+    color: white;
+    background-color: royalblue;
+    font-size: 20px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+
+}
+#product1 p{
+    font-size: 23px;
+    font-family: apple;
+
+}
+#product1 h1{
+    font-size: 60px;
+    font-family: apple;
+
+}
+
+#product2{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    padding-top: 40px;
+    height: 610px;
+    width: 48% ;
+    background-image: url(https://www.apple.com/v/home/ci/images/promos/ipad-pro/promo_ipad_pro__c529dk533k4m_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#product3{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    color: black;
+    padding-top: 40px;
+    height: 610px;
+    width: 48% ;
+    background-image: url(https://www.apple.com/v/home/ci/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#product4{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    color: black;
+    padding-top: 40px;
+    height: 610px;
+    width: 48% ;
+    background-image: url(https://www.apple.com/v/home/ci/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#product5{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    color: black;
+    padding-top: 40px;
+    height: 610px;
+    width: 48% ;
+    background-image: url(https://www.apple.com/v/home/ci/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+#product6{
+    margin: 10px;
+   
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    color: black;
+    padding-top: 40px;
+    height: 610px;
+    width: 48% ;
+    background-image: url(https://www.apple.com/v/home/ci/images/promos/apple-card/promo_apple_card__5cm7draujpey_medium_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+#product2 button{
+    color: white;
+    background-color: royalblue;
+    font-size: 20px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+    margin-right: 10px;
+
+}
+
+#product3 button{
+    color: white;
+    background-color: royalblue;
+    font-size: 20px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+    margin-right: 10px;
+
+}
+#product4 button{
+    color: white;
+    background-color: royalblue;
+    font-size: 20px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+    margin-right: 10px;
+
+}
+#product5 button{
+    color: white;
+    background-color: royalblue;
+    font-size: 20px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+    margin-right: 10px;
+
+}
+#product6 button{
+    color: white;
+    background-color: royalblue;
+    font-size: 20px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+    margin-right: 10px;
+
+}
+
+#product-section #pro-buy-btn{
+    background-color: transparent;
+    color: royalblue;
+    border: 2px solid royalblue;
+    padding: 10px 40px;
+}
+
+
+#product2 p{
+    font-size: 23px;
+    font-family: apple;
+
+}
+#product2 h1{
+    font-size: 60px;
+    font-family: apple;
+
+}
+
+#product3 p{
+    font-size: 23px;
+    font-family: apple;
+
+}
+#product3 h1{
+    font-size: 60px;
+    font-family: apple;
+
+}
+
+
+#product4 p{
+    font-size: 23px;
+    font-family: apple;
+
+}
+#product4 h1{
+    font-size: 60px;
+    font-family: apple;
+
+}
+
+#product5 p{
+    font-size: 23px;
+    font-family: apple;
+
+}
+#product5 h1{
+    font-size: 60px;
+    font-family: apple;
+
+}
+
+#product6 p{
+    font-size: 23px;
+    font-family: apple;
+
+}
+#product6 h1{
+    font-size: 60px;
+    font-family: apple;
+
+}
+
+#tv-section{
+    position: relative;
+    height: 700px;
+    width: 100%;
+    background-color: black;
+    margin: 40px;
+    overflow: hidden;
+    
+
+}
+#tv-section:hover .hide-section{
+    bottom: 0%;
+    transition: all ease 0.3s;
+   
+}
+
+#tv-section img{
+     height: 100%;
+     width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hide-section{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background:linear-gradient(transparent,black);
+    display: flex;
+    align-items: flex-end;
+  
+    padding: 30px;
+}
+
+.hide-section button{
+    background-color: white;
+    border-radius: 40px;
+    padding: 20px 30px;
+    font-size: 18px;
+}
+
+.hide-section p{
+   color: white;
+    border-radius: 40px;
+    padding: 20px 30px;
+    font-size: 28px;
+}
+
+.main-tv-section{
+    min-height: 900px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+footer {
+    background-color: #f5f5f7;
+    color: #6e6e73;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 40px 20px;
+    font-size: 14px;
+  }
+  
+  .footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .footer-links {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #d2d2d7;
+    padding-bottom: 20px;
+  }
+  
+  .footer-links h4 {
+    color: #1d1d1f;
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-links li {
+    margin: 6px 0;
+  }
+  
+  .footer-links a {
+    color: #6e6e73;
+    text-decoration: none;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+    color: #1d1d1f;
+  }
+  
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .footer-bottom p {
+    margin: 10px 0;
+  }
+  
+  .footer-bottom-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .footer-bottom-links a {
+    color: #6e6e73;
+    text-decoration: none;
+  }
+  
+  .footer-bottom-links a:hover {
+    text-decoration: underline;
+    color: #1d1d1f;
+  }
+  
